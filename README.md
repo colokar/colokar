@@ -3,6 +3,7 @@
 💻 Analista de Sistemas enfocado en desarrollo de soluciones integrales.  
 ⚙️ Capaz de diseñar, automatizar y visualizar sistemas completos usando Python, JavaScript, HTML y CSS.
 
+<img src="https://giphy.com/gifs/tecnicageracao-4rZA5D22301iMgrUNd">
 ---
 
 ## 🚀 Tecnologías
@@ -24,7 +25,3 @@
 ## 🎯 Objetivo
 
 Seguir desarrollando soluciones que integren datos, automatización y visualización de forma eficiente.
-
-## 💻 En acción
-
-<img src="https://giphy.com/gifs/tecnicageracao-4rZA5D22301iMgrUNd" width="500">
